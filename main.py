@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Write the AI-stocks-versus-Bitcoin one-liner to the output file."""
+"""Write the AI-stocks-versus-Bitcoin one-liner to the output file.
+
+The call: both sides burn electricity, but AI stocks convert it into
+invoices companies must pay, while Bitcoin converts it into a ledger
+nobody must buy. Necessity beats optionality over the next 12 months.
+"""
 
 import os
 import sys
